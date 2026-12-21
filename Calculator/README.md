@@ -45,7 +45,6 @@ The calculator window should open.
 Python-GUI-Calculator/
 ├── Calculator.py
 ├── README.md
-└── .gitignore
 ```
 
 ## What I Practised
