@@ -48,14 +48,6 @@ CampusFlow supports four roles:
 | Testing | Python `unittest` |
 | Packaging | PyInstaller |
 
-## Screenshots
-
-Add screenshots of the application here after capturing them from your running build. For example:
-
-```md
-![CampusFlow dashboard](docs/images/dashboard.png)
-```
-
 ## Requirements
 
 For the included Windows setup workflow, install:
@@ -71,7 +63,7 @@ The application is designed to connect to a local MySQL instance by default. The
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/CampusFlow.git
+   git clone https://github.com/Pushkar-33/CampusFlow.git
    cd CampusFlow
    ```
 
