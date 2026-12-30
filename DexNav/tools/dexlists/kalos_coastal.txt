@@ -1,0 +1,18 @@
+# X / Y - Coastal Kalos dex (153). Source: poketools.com/regional-pokedex/kalos
+start=1
+Drifloon|Drifblim|Mienfoo|Mienshao|Zangoose|Seviper|Spoink|Grumpig|Absol|Inkay|
+Malamar|Lunatone|Solrock|Bagon|Shelgon|Salamence|Wingull|Pelipper|Taillow|Swellow|
+Binacle|Barbaracle|Dwebble|Crustle|Tentacool|Tentacruel|Wailmer|Wailord|Luvdisc|Skrelp|
+Dragalge|Clauncher|Clawitzer|Staryu|Starmie|Shellder|Cloyster|Qwilfish|Horsea|Seadra|
+Kingdra|Relicanth|Sandile|Krokorok|Krookodile|Helioptile|Heliolisk|Hippopotas|Hippowdon|Rhyhorn|
+Rhydon|Rhyperior|Onix|Steelix|Woobat|Swoobat|Machop|Machoke|Machamp|Cubone|
+Marowak|Kangaskhan|Mawile|Tyrunt|Tyrantrum|Amaura|Aurorus|Aerodactyl|Ferroseed|Ferrothorn|
+Snubbull|Granbull|Electrike|Manectric|Houndour|Houndoom|Eevee|Vaporeon|Jolteon|Flareon|
+Espeon|Umbreon|Leafeon|Glaceon|Sylveon|Emolga|Yanma|Yanmega|Hawlucha|Sigilyph|
+Golett|Golurk|Nosepass|Probopass|Makuhita|Hariyama|Throh|Sawk|Starly|Staravia|
+Staraptor|Stunky|Skuntank|Nidoran♀|Nidorina|Nidoqueen|Nidoran♂|Nidorino|Nidoking|Dedenne|
+Chingling|Chimecho|Mime Jr.|Mr. Mime|Solosis|Duosion|Reuniclus|Wynaut|Wobbuffet|Roggenrola|
+Boldore|Gigalith|Sableye|Carbink|Tauros|Miltank|Mareep|Flaaffy|Ampharos|Pinsir|
+Heracross|Pachirisu|Slowpoke|Slowbro|Slowking|Exeggcute|Exeggutor|Chatot|Mantyke|Mantine|
+Clamperl|Huntail|Gorebyss|Remoraid|Octillery|Corsola|Chinchou|Lanturn|Alomomola|Lapras|
+Articuno|Zapdos|Moltres

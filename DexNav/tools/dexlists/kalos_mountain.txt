@@ -1,0 +1,18 @@
+# X / Y - Mountain Kalos dex (151). Source: poketools.com/regional-pokedex/kalos
+start=1
+Diglett|Dugtrio|Trapinch|Vibrava|Flygon|Gible|Gabite|Garchomp|Geodude|Graveler|
+Golem|Slugma|Magcargo|Shuckle|Skorupi|Drapion|Wooper|Quagsire|Goomy|Sliggoo|
+Goodra|Karrablast|Escavalier|Shelmet|Accelgor|Bellsprout|Weepinbell|Victreebel|Carnivine|Gastly|
+Haunter|Gengar|Poliwag|Poliwhirl|Poliwrath|Politoed|Ekans|Arbok|Stunfisk|Barboach|
+Whiscash|Purrloin|Liepard|Poochyena|Mightyena|Patrat|Watchog|Pawniard|Bisharp|Klefki|
+Murkrow|Honchkrow|Foongus|Amoonguss|Lotad|Lombre|Ludicolo|Buizel|Floatzel|Basculin|
+Phantump|Trevenant|Pumpkaboo|Gourgeist|Litwick|Lampent|Chandelure|Rotom|Magnemite|Magneton|
+Magnezone|Voltorb|Electrode|Trubbish|Garbodor|Swinub|Piloswine|Mamoswine|Bergmite|Avalugg|
+Cubchoo|Beartic|Smoochum|Jynx|Vanillite|Vanillish|Vanilluxe|Snover|Abomasnow|Delibird|
+Sneasel|Weavile|Timburr|Gurdurr|Conkeldurr|Torkoal|Sandshrew|Sandslash|Aron|Lairon|
+Aggron|Larvitar|Pupitar|Tyranitar|Heatmor|Durant|Spinarak|Ariados|Spearow|Fearow|
+Cryogonal|Skarmory|Noibat|Noivern|Gligar|Gliscor|Hoothoot|Noctowl|Igglybuff|Jigglypuff|
+Wigglytuff|Shuppet|Banette|Zorua|Zoroark|Gothita|Gothorita|Gothitelle|Bonsly|Sudowoodo|
+Spinda|Teddiursa|Ursaring|Lickitung|Lickilicky|Scyther|Scizor|Ditto|Swablu|Altaria|
+Druddigon|Deino|Zweilous|Hydreigon|Dratini|Dragonair|Dragonite|Xerneas|Yveltal|Zygarde|
+Mewtwo
