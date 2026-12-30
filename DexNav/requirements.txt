@@ -1,3 +1,0 @@
-Pillow>=10.0
-# only needed to build the .exe:
-pyinstaller>=6.0
