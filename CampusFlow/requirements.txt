@@ -1,0 +1,6 @@
+# CampusFlow runtime dependencies
+mysql-connector-python>=9.0,<10
+ttkthemes>=3.2.2
+
+# Build tool (only needed to create a Windows .exe)
+pyinstaller>=6.0
